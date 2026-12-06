@@ -1,0 +1,212 @@
+{
+  "frame_id": "map",
+  "line_yaw": 0.86598,
+  "towers": [
+    {
+      "tower_id": "tower_1",
+      "x": 2.669,
+      "y": 2.611,
+      "front_yaw": -0.70482,
+      "insulators": [
+        {
+          "number": 1,
+          "color": "brown",
+          "status": "Износ"
+        },
+        {
+          "number": 2,
+          "color": "black",
+          "status": "Исправен"
+        },
+        {
+          "number": 3,
+          "color": "brown",
+          "status": "Износ"
+        },
+        {
+          "number": 4,
+          "color": "red",
+          "status": "Дефект"
+        }
+      ]
+    },
+    {
+      "tower_id": "tower_2",
+      "x": 4.687,
+      "y": 4.984,
+      "front_yaw": -0.70482,
+      "insulators": [
+        {
+          "number": 1,
+          "color": "brown",
+          "status": "Износ"
+        },
+        {
+          "number": 2,
+          "color": "black",
+          "status": "Исправен"
+        },
+        {
+          "number": 3,
+          "color": "brown",
+          "status": "Износ"
+        },
+        {
+          "number": 4,
+          "color": "black",
+          "status": "Исправен"
+        }
+      ]
+    },
+    {
+      "tower_id": "tower_3",
+      "x": 7.182,
+      "y": 7.917,
+      "front_yaw": -0.70482,
+      "insulators": [
+        {
+          "number": 1,
+          "color": "black",
+          "status": "Исправен"
+        },
+        {
+          "number": 2,
+          "color": "brown",
+          "status": "Износ"
+        },
+        {
+          "number": 3,
+          "color": "brown",
+          "status": "Износ"
+        },
+        {
+          "number": 4,
+          "color": "black",
+          "status": "Исправен"
+        }
+      ]
+    }
+  ],
+  "wires": [
+    {
+      "from_tower": "tower_1",
+      "to_tower": "tower_2",
+      "insulator_number": 1,
+      "start": [
+        2.28,
+        2.154,
+        1.05
+      ],
+      "end": [
+        4.298,
+        4.527,
+        1.05
+      ]
+    },
+    {
+      "from_tower": "tower_1",
+      "to_tower": "tower_2",
+      "insulator_number": 2,
+      "start": [
+        3.058,
+        3.068,
+        1.05
+      ],
+      "end": [
+        5.076,
+        5.441,
+        1.05
+      ]
+    },
+    {
+      "from_tower": "tower_1",
+      "to_tower": "tower_2",
+      "insulator_number": 3,
+      "start": [
+        3.058,
+        3.068,
+        0.75
+      ],
+      "end": [
+        5.076,
+        5.441,
+        0.75
+      ]
+    },
+    {
+      "from_tower": "tower_1",
+      "to_tower": "tower_2",
+      "insulator_number": 4,
+      "start": [
+        2.28,
+        2.154,
+        0.75
+      ],
+      "end": [
+        4.298,
+        4.527,
+        0.75
+      ]
+    },
+    {
+      "from_tower": "tower_2",
+      "to_tower": "tower_3",
+      "insulator_number": 1,
+      "start": [
+        4.298,
+        4.527,
+        1.05
+      ],
+      "end": [
+        6.793,
+        7.46,
+        1.05
+      ]
+    },
+    {
+      "from_tower": "tower_2",
+      "to_tower": "tower_3",
+      "insulator_number": 2,
+      "start": [
+        5.076,
+        5.441,
+        1.05
+      ],
+      "end": [
+        7.571,
+        8.374,
+        1.05
+      ]
+    },
+    {
+      "from_tower": "tower_2",
+      "to_tower": "tower_3",
+      "insulator_number": 3,
+      "start": [
+        5.076,
+        5.441,
+        0.75
+      ],
+      "end": [
+        7.571,
+        8.374,
+        0.75
+      ]
+    },
+    {
+      "from_tower": "tower_2",
+      "to_tower": "tower_3",
+      "insulator_number": 4,
+      "start": [
+        4.298,
+        4.527,
+        0.75
+      ],
+      "end": [
+        6.793,
+        7.46,
+        0.75
+      ]
+    }
+  ]
+}
